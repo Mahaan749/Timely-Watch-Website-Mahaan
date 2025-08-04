@@ -1,0 +1,1697 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:rgb(252, 245, 235);
+}
+
+#navBar {
+    z-index:1;
+    height:55px;
+    width:100%;
+    display:flex;
+    justify-content:space-around;
+    align-items:center; /* Center vertically */
+    background-color:#F1F0EA;
+    position:fixed;
+}
+
+/* For the logo part */
+
+/* Aligning icons of navbar */
+.logo-flex{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    /* Remove vertical margin */
+    margin: 0;
+    margin-top: -8px; /* Move logo and links up further */
+}
+
+/* Adjusting the width of icons of navbar */
+.icons{
+    width:14px;
+    height:14px;
+    position:relative;
+    right:2px;
+    bottom:1px;
+}
+
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -8px; /* Move logo up to match links */
+}
+
+.hourglass-icon{
+    width:16px;
+    height:17px;
+    position:relative;
+    left:4px;
+}
+
+.logo-second{
+    font-weight:bolder;
+    font-size:25px;
+    color:black;
+    text-decoration:none;
+    margin-left:5px;
+}
+
+.trademark{
+    font-size:10px;
+    position:relative;
+    bottom:7px;
+}
+
+/* Styling Every Content of navbar */
+
+.navbar-content{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:black;
+    font-size:16px;
+    text-decoration:none;
+    /* Remove vertical margin */
+    margin: 0;
+}
+
+
+/* Adding hover effect on Contents */
+
+.size:hover{
+    color:rgba(0,0,0,0.65);
+}
+
+/* Adding underline when the product section is active  */
+.active{
+    border-bottom:1.6px solid rgb(95, 95, 95);
+}
+
+.under-div{
+    height:55px;
+    background-color:rgb(252, 245, 235);
+}
+/* Navbar Section Ends  */
+
+
+
+/* Home page */
+/* Most Loved Watches  */
+.top-sellers p{
+    text-align:center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight:bold;
+    font-size:40px;
+    margin-top:80px;
+    margin-bottom:20px;
+}
+
+/* for aligning top-selling-watches at center  */
+.top-seller-container{
+    display:flex;
+    justify-content:center;
+    margin-bottom:160px;    
+}
+
+/* For aligning loved watches properly  */
+.top-selling-watches{
+    width:70%;
+    height:auto;
+    display:flex;
+    justify-content:space-evenly;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+/* For blogPage OverView   */
+.blogPage-Overview{
+    background-color:antiquewhite;
+    padding-bottom:90px;
+}
+
+.blogPage-title-container{
+    margin-bottom:95px;
+}
+
+.blogPage-title{
+    text-align:center;
+    background-color:white;
+    padding:20px;
+    text-transform:uppercase;
+    font-family:'Times New Roman', Times, serif;
+    font-weight:bold;
+    font-size:40px;
+    color:green;
+}
+
+.blogPage-content-section{
+    display:flex;
+    align-items:center;
+    justify-content:space-evenly;
+    margin-top:45px;
+}
+
+.blogPage-image-container{
+    width:440px;
+    height:425px;
+    position:relative;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:2px 2px 10px grey;
+}
+
+.blogPage-image{
+    height:100%;
+    width:100%;
+    position:absolute;
+    object-fit:cover;
+}
+
+.blogPage-content{
+    background-color:white;
+    width:60%;
+    height:425px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+    border-radius:15px;
+    padding:0px 50px;
+}
+
+.blogPage-content-heading{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size:30px;
+    text-decoration:underline;
+    color:rgb(72, 72, 72);
+    padding-top:10px;
+    padding-bottom:10px;
+}
+
+.blogPage-topics-container{
+    margin-top:10px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:3px;
+}
+
+.blogPage-topics{
+    text-align:center;
+    color:grey;
+    font-size:18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+/* Designing the aboutus overview portion  */
+.aboutus-Overview{
+    width:100%;
+    height:auto;
+    text-align:center;
+    padding:30px 5px;
+    margin-top:60px;
+    margin-bottom:60px;
+}
+
+.aboutus-title-container{
+    display:flex;
+    justify-content:center;
+}
+
+.aboutusPage-title{
+    font-size:40px;
+    width:89.5%;
+    border-radius:15px;
+    text-transform:uppercase;
+    font-family:'Times New Roman', Times, serif;
+    font-weight:bold;
+    color:green;
+    padding-top:10px;
+    padding-bottom:10px;
+}
+
+.aboutus-content-section{
+    display:flex;
+    justify-content:space-evenly;
+    margin-top:50px;
+    margin-bottom:50px;
+}
+
+.aboutus-content{
+    background-color:white;
+    width:65%;
+    border-radius:15px;
+    padding:20px 50px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:30px;
+}
+
+.aboutus-content-heading{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size:30px;
+    text-decoration:underline;
+    color:rgb(72, 72, 72);
+    padding-top:10px;
+    padding-bottom:10px;
+}
+
+.aboutus-content-history{
+    color:grey;
+    font-size:18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top:5px;
+    padding-top:10px;
+    padding-bottom:10px;
+    line-height:23px;
+}
+
+
+/* Decoration the Image Slider  */
+.slider-container{
+    width:290px;
+    height:355px;
+    border-radius:15px;
+    overflow:hidden;
+    position:relative;
+    box-shadow:5px 5px 10px grey;
+}
+
+.image-slide{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    position:absolute;
+    left:0px;
+}
+
+/* Designing the Research Page Overview  */
+.research-overview-container{
+    display:flex;
+    justify-content:center;
+    margin-bottom:150px;
+}
+
+.research-overview{
+    border-radius:15px;
+    width:80%;
+    background-color:white;
+    height:auto;
+    padding:50px;
+    /* box-shadow:1px 1px 10px grey; */
+}
+
+.research-title{
+    text-transform:uppercase;
+    font-weight:bold;
+    font-family:'Times New Roman', Times, serif;
+    text-align:center;
+    font-size:40px;
+    color:green;
+    padding:17px;
+    margin:20px 0px;
+}
+
+.research-content{
+    text-align:center;
+    color:grey;
+}
+
+.research-content p{
+    font-size:17px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height:30px;
+}
+
+.research-comparision-container{
+    margin:38px 0px;
+    display:flex;
+    justify-content:space-around;
+}
+
+.comparision-item p{
+    text-align:center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:rgb(80, 77, 77);
+    padding:6px 0px;
+}
+
+/* Designing Image containters  */
+.comparision-image-container{
+    height:200px;
+    width:400px;
+    position:relative;
+    border-radius:15px;
+    box-shadow:2px 2px 10px grey;
+    overflow:hidden;
+}
+
+.comparision-image{
+    height:100%;
+    width:100%;
+    object-fit:cover;
+    position:absolute;
+}
+
+
+/* Designing the button of research Overview  */
+.research-button-container{
+    margin-top:30px;
+    display:flex;
+    justify-content:center;
+}
+
+.research-btn{
+    background-color:rgb(69, 68, 68);
+    border-radius:15px;
+    color:white;
+    text-decoration:none;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding:10px 20px;
+}
+
+.research-btn:hover{
+    background-color:rgb(38, 37, 37);
+}
+
+
+
+
+/* Customer Review Portion  */
+
+.happy-customers{
+    padding-top:80px;
+    padding-bottom:30px;
+    text-align:center;
+    font-size:40px;
+    color:green;
+    font-weight:bold;
+
+}
+.customer-review-section-container{
+    display:flex;
+    justify-content:center;
+}
+
+.happy-customer{
+    color:green;
+}
+
+.customer-review-section{
+    width:80%;
+    display:flex;
+    justify-content:space-evenly;
+    flex-wrap:wrap;
+}
+
+.customer-review-container{
+    width:34%;
+    height:250px;
+    background-color:white;
+    padding:25px;
+    margin-top:30px;
+    margin-bottom:35px;
+}
+
+.customer-image-container{
+    display:flex;
+    justify-content:center;
+}
+
+.customer-image{
+    width:80px;
+    height:82px;
+    border-radius:50%;
+}
+
+.star-icons{
+    margin-top:12px;
+    margin-bottom:10px;
+    text-align:center;
+}
+
+.stars{
+    width:16px;
+    height:15px;
+}
+
+.customer-review p{
+    text-align:center;
+    color:grey;
+    font-style:italic;
+    font-size:14px;
+}
+
+.customer-details{
+    margin-top:10px;
+    display:flex;
+    justify-content:center;
+    gap:5px;
+    font-size:13px;
+    color:rgb(80, 77, 77);
+}
+
+.customer-name{
+    color:rgb(106, 106, 106);
+    font-weight:bold;
+}
+/* Home Page Section Ends  */
+
+
+/* Blog Page  */
+
+/* Decorating the hero section of blog page  */
+.blog-hero-image{
+    width:100%;
+    height:600px;
+    object-fit:cover;
+}
+
+.blog-hero-content{
+    position:absolute;
+    font-size:100px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: 5px solid white;
+    padding:7px;
+    color:white;
+    top:200px;
+    left:600px;
+}
+
+.blog-quote1{
+    color:white;
+    position:absolute;
+    font-size:18px;
+    top:370px;
+    left:550px;
+}
+
+.blog-quote2{
+    color:white;
+    position:absolute;
+    font-size:18px;
+    top:395px;
+    left:825px;
+}
+
+.heart-image{
+    height:125px;
+    width:125px;
+    position:relative;
+    bottom:450px;
+    left:200px;
+}
+/* Blog Page Ends  */
+
+
+/* product page  */
+/*Designing individual products*/
+.product{
+    padding-top:40px;
+    width:260px;
+    height:auto;
+    overflow:hidden;
+    border-radius:5px;
+    text-align:center;
+}
+
+/* Designing discount icon */
+.product-discount-container{
+    height:35px;
+    width:35px;
+    position:absolute;
+    top:10px;
+    right:10px;
+    color:white;
+    background-color:#cda07d;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index: 10;
+}
+
+/* Adjusting product image  */
+.product-image{
+    width:95%;
+    height:auto;
+}
+
+/* Adjusting product details  */
+.product-details{
+    padding:15px;
+}
+
+.product-category{
+    color:rgb(145, 143, 143);
+    text-transform:uppercase;
+    font-size:12px;
+}
+
+.product-name{
+    margin-top:2px;
+    margin-bottom:7px;
+    font-size:17px;
+    color:darkred;
+}
+
+.product-price{
+    display:flex;
+    justify-content:center;
+    gap:9px;
+    font-size:15px;
+    margin-bottom:19px;
+}
+
+.product-old-price{
+    color:grey;
+    text-decoration:line-through;
+}
+
+.product-new-price{
+    color:rgba(0, 128, 0,0.75);
+    font-weight:bold;
+}
+
+.product-button{
+    background-color: rgb(181, 118, 81);
+    color: white;
+    padding: 7px 13px 7px 13px ;
+    font-size: 13px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration:none;
+    text-transform: uppercase;
+}
+
+/* Adding hover effect on product-button  */
+.product-button:hover{
+    background-color: rgb(130, 82, 55);  
+}
+
+/* For Product Trust Portion  */
+.product-trust{
+    width:100%;
+    height:auto;
+    font-size:22px;
+    margin-bottom:20px;
+    padding-top:50px;
+    padding-bottom:15px;
+    border-top:1px solid antiquewhite;
+    display:flex;
+    justify-content:space-evenly;
+}
+
+/* For trust Section  */
+.trust-logo{
+    height:35px;
+    width:40px;
+}
+
+/* Aligning Trust section using Flexbox  */
+.product-trust-since{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:5px;
+}
+/* Product page Ends   */
+
+
+/* Product Description Page  */
+.watch-image{
+    width:400px;
+    height:auto;
+    border-radius:50px;
+    position:relative;
+    left:10px;
+}
+
+.product-info{
+    background-color:white;
+    padding:25px;
+    width:525px;
+    border-radius:10px;
+    color: black;
+}
+
+.spans{
+    display:flex;
+    gap:8px;
+}
+
+.span1{
+    font-size:25px;
+    font-weight:bold;
+}
+
+.span2{
+    color:rgb(224, 5, 5);
+    position:relative;
+    top:9px;
+}
+
+.watch-full-name{
+    margin-top:10px;
+    font-size:17px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:grey;
+}
+
+.watchid{
+    font-size:14px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:rgb(102, 102, 102);
+    margin-bottom:10px;
+}
+
+.watch-conditions{
+    display:flex;
+    gap:8px;
+    margin-top:3px;
+    margin-bottom:3px;
+    margin-right:80px;
+}
+
+.stock-available{
+    background-color:rgb(184, 183, 183);
+    color:white;
+    padding:5px;
+    border-radius:10px;
+}
+
+.stock-tradein{
+    background-color:rgb(184, 183, 183);
+    color:white;
+    padding:5px;
+    border-radius:10px;
+}
+
+.stock-condition{
+    padding:5px;
+    font-weight:bold;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.watch-netprice{
+    font-weight:bold;
+    margin-top:40px;
+    margin-bottom:35px;
+    font-size:35px;
+    color:rgb(228, 25, 25);
+}
+
+.details-heading{
+    width:225px;
+    font-size:29px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    border-bottom:1px solid rgb(46, 46, 46);
+    padding-bottom:5px;
+}
+
+.case{
+    margin-top:30px;
+}
+
+.description{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.case1{
+    display:flex;
+    background-color:rgb(233, 232, 232);
+    padding:10px;
+    margin-top:8px;
+}
+
+.case2{
+    display:flex;
+    padding:10px;
+    margin-top:8px;
+}
+
+.band{
+    margin-top:40px;
+    margin-bottom:20px;
+}
+
+.band1{
+    display:flex;
+    background-color:rgb(233, 232, 232);
+    padding:10px;
+    margin-top:8px;
+}
+
+.band2{
+    display:flex;
+    padding:10px;
+    margin-top:8px;
+}
+
+.quantity-selector{
+    width:97%;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding-top:40px;
+    border-top:1px solid rgb(131, 130, 130);
+    position:relative;
+    left:10px;
+}
+
+.quantity-selector p{
+    color:grey;
+    font-size:17px;
+
+}
+
+.cart{
+    width:100px;
+    display:flex;
+    justify-content:space-evenly;
+}
+
+.button{
+    height:30px;
+    width:30px;
+    border:none;
+}
+
+.quantity-container{
+    width:50px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.add-to-bag{
+    text-align:center;
+    border-radius:10px;
+    padding:14px 0px 14px 0px;
+    margin-top:20px;
+    cursor:pointer;
+}
+
+.add-to-bag:hover{
+    background-color:rgb(51, 51, 51);
+} 
+/* Product Description Page Ends */
+
+/* Research Page  */
+/* Designing Research Hero Page  */
+.research-hero-image{
+    width:100%;
+    height:600px;
+    object-fit:cover;
+}
+
+.research-hero-content-first{
+    color:rgb(105, 101, 101);
+    position:absolute;
+    top:185px;
+    left:130px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size:128px;
+}
+
+.research-hero-content-second{
+    color:rgb(105, 101, 101);
+    position:absolute;
+    top:350px;
+    left:136px;
+    font-family:Georgia, Times, 'Times New Roman', serif;
+    font-size:110px; 
+    text-decoration:underline dotted;
+}
+
+/* Aligning all the images of research page properly */
+.comparison img{
+    height: 370px;
+    width: 695px;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+.comparison img:hover{
+    box-shadow:2px 2px 10px grey;
+}
+
+/* About us page  */
+.aboutus-hero-image{
+    width:100%;
+    height:600px;
+    object-fit:cover;
+}
+
+.aboutus-hero-content-first{
+    color:rgba(0, 0, 0, 0.25);
+    position:absolute;
+    top:235px;
+    left:690px;
+    font-family:'Trebuchet MS', sans-serif;
+    font-weight:bold;
+    font-size:90px;
+    text-decoration:underline dotted;
+}
+
+.aboutus-hero-content-second{
+    color:rgba(0, 0, 0, 0.25);
+    position:absolute;
+    top:350px;
+    left:830px;
+    font-family:'Trebuchet MS', sans-serif;
+    font-size:20px; 
+    text-decoration:underline;  
+}
+
+.team-quote-first{
+    width:300px;
+    color:rgba(0, 0, 0, 0.25);
+    position:absolute;
+    top:450px;
+    left:1090px;
+    font-family:'Trebuchet MS', sans-serif;
+    font-size:14px;  
+}
+
+.team-quote-second{
+    width:300px;
+    color:rgba(0, 0, 0, 0.5);
+    position:absolute;
+    top:488px;
+    left:1080px;
+    font-family:'Trebuchet MS', sans-serif;
+    font-size:14px;  
+}
+/* about us page ends  */
+
+
+
+/* For footer */
+
+footer{
+    color:#F1F0EA;
+    background-color:#2D232e;
+    padding-top:25px;
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    padding-top:30px;
+}
+
+.company-logo{
+    margin-left:10px;
+    margin-top:50px;
+    font-size:20px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.company-logo-first{
+    display:flex;
+    justify-content:center;
+}
+
+.logo-content{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin:5px;    
+}
+.logo-content-trademark{
+    font-size:10px;
+    position:relative;
+    top:7px;
+    right:5px;
+}
+
+.footer-content{
+    width:25%;
+}
+
+h3{
+    font-size:25px;
+    margin-bottom:15px;
+    text-align:center;
+}
+
+.footer-content p{
+    text-align:center;
+    padding:5px;
+}
+
+/* For quick links  */
+.links{
+    text-align:center;
+    padding:5px;
+}
+
+.links a{
+    color:#F1F0EA;
+    text-decoration:none;
+}
+
+/* Adding hover effect on anchor tag of quick links */
+.links a:hover{
+    color:rgba(255, 165, 0,0.75);
+}
+
+/* aligning content of socials  */
+.socials{
+    display:flex;
+    justify-content:center;
+}
+
+/* aligning anchor tags of socials icons */
+.socials a{
+    margin-left:8px;
+}
+
+/* Adjusting the width of footer socials icons  */
+.footer-socials-icons{
+    height:24px;
+    width:22px;
+}
+
+/* adjusting the property of bottom copyright bar  */
+.bottombar{
+    width:100%;
+    height:30px;
+    margin-top:25px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-color:rgba(255, 165, 0,0.75);
+}
+/* Footer Ends  */
+
+/* Homepage inline <style> tag styles (added from original HTML) */
+.panel {
+  background-color: #534B52 !important;
+  color: white !important;
+  text-align: center;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  width: 100vw;
+  margin: 0;
+  padding-left: 0;
+  padding-right: 0;
+  box-sizing: border-box;
+}
+
+.hero-image{
+    width:100%;
+    height:570px;
+    object-fit: cover;
+}
+
+.hero-content{
+    position:absolute;
+    top:180px;
+    left:50px;
+}
+
+.hero-content-first{
+    color:rgb(242, 232, 232);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size:50px;
+    margin-bottom:25px;
+}
+
+.hero-content-second{
+    color:white;
+    text-decoration:none;
+    font-size:23px;
+    border:2px solid white;
+    border-radius:20px;
+    padding:7px 17px 7px 17px;
+    position:relative;
+    left:30px;
+}
+
+.hero-content-second:hover{
+    border:2.5px solid white;
+}
+
+/* About Us page inline <style> tag styles (added from original HTML) */
+.image-container {
+    text-align: center;
+}
+
+.about-company-container{
+    margin-top:50px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.about-company{
+    margin-top:40px;
+    width:42%;
+    text-align:center;
+    padding:30px;
+    background-color:white;
+    border-radius:15px;
+}
+
+.about-company h2{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color:rgb(72, 72, 72);
+    padding-top:10px;
+    padding-bottom:10px;
+}
+
+.about-company p{
+    color:grey;
+    font-size:16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top:5px;
+    padding-top:10px;
+    padding-bottom:10px;
+}
+
+.meet-our-team{
+    width:75%;
+    text-align:center;
+    margin-top:70px;
+    padding-top:10px;
+    padding-bottom:10px;
+    border-radius:15px;
+    font-family:Georgia, 'Times New Roman', Times, serif; 
+}
+
+.card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    text-align: center;
+    background-color: #f1f1f1;
+    width: 310px;
+}
+
+.card:hover {
+    box-shadow: 5px 5px 10px 0 rgba(0, 0, 0, 0.8);
+}
+
+.card img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.card-text {
+    padding: 20px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: space-around;
+    margin-top:39px;
+    padding: 20px;
+}
+
+.feedback-container{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center
+}
+
+.feedback{
+    background-color:white;
+    width:75%;
+    text-align:center;
+    margin-top:70px;
+    padding-top:15px;
+    padding-bottom:15px;
+    border-radius:15px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color:rgb(72, 72, 72);      
+}
+
+.feedback-button-container{
+    background-color:rgb(181, 118, 81);
+    width:10%;
+    text-align:center;
+    margin-top:30px;
+    margin-bottom:70px;
+    padding-top:12px;
+    padding-bottom:12px;
+    border-radius:20px;
+}
+
+.feedback-button-container:hover{
+    background-color:rgb(158, 106, 76);
+}
+
+.feedback-button-container a{
+    color:white;
+    font-size:18px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-decoration: none;
+    text-transform:capitalize;
+}
+
+/* Product Page and Product Details inline <style> tag styles (added from original HTML) */
+.product-panel{
+    text-align:center;
+    font-size:19px;
+    padding-top:5px;
+    padding-bottom:5px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* Search and Filter Styles */
+.search-filter-container {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 1200px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.search-section {
+    margin-bottom: 20px;
+}
+
+.search-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.search-input:focus {
+    border-color: #534B52;
+}
+
+.filter-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.filter-group label {
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+.filter-select {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+}
+
+.price-inputs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.price-input {
+    width: 80px;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+}
+
+.clear-filters-btn {
+    background-color: #534B52;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.clear-filters-btn:hover {
+    background-color: #3a3339;
+}
+
+.results-count {
+    text-align: center;
+    margin: 20px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.loading {
+    text-align: center;
+    padding: 40px;
+    font-size: 18px;
+    color: #666;
+}
+
+.no-results {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+}
+
+.no-results p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.stock-info {
+    margin: 5px 0;
+    font-size: 12px;
+}
+
+.in-stock {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.out-of-stock {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+/* Authentication Styles */
+.auth-container {
+  min-height: calc(100vh - 55px - 200px); /* navbar + footer height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+}
+
+.auth-form {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+.auth-form h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-input:focus {
+    border-color: #534B52;
+}
+
+.auth-button {
+    width: 100%;
+    background-color: #534B52;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.auth-button:hover:not(:disabled) {
+    background-color: #3a3339;
+}
+
+.auth-button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.auth-links {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.auth-links a {
+    color: #534B52;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.auth-links a:hover {
+    text-decoration: underline;
+}
+
+.error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.all-product-container{
+    display:flex;
+    justify-content:center;
+    padding-bottom:90px;
+}
+
+.product-container{
+    display:flex;
+    justify-content:space-evenly;
+    flex-wrap:wrap;
+}
+
+.announcement{
+    text-transform:uppercase;
+    text-align:center;
+    font-size:20px;
+    padding-top:7px;
+    padding-bottom:10px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.product-description-section{
+    padding-top:85px;
+    padding-bottom:100px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.product-description{
+    width:78%;
+    background-color:antiquewhite;
+    padding:30px;
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:150px;
+}
+
+/* Research Page inline <style> tag styles (added from original HTML) */
+table{
+    margin-top:130px;
+    margin-bottom:100px;
+}
+
+.comparision-list{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:35px;
+    font-weight:bold;
+    color:rgb(94, 90, 71);
+}
+
+td{
+    padding: 17px;
+}
+
+.research-image-container{
+    text-align:center;
+}
+
+.comparision-description{
+    border-radius:20px;
+    padding-top:30px;
+    padding-right:35px;
+    padding-left:35px;
+    line-height:25px;
+    background-color:white !important;
+    text-align:center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border:1px solid #e0e0e0;
+}
+
+.comparison a{
+    color:blue;
+}
+
+/* --- Responsive Design: Tablet and Below --- */
+@media (max-width: 768px) {
+  #navBar {
+    flex-direction: column;
+    height: auto;
+    padding: 0.5rem 0;
+    position: static;
+  }
+  .logo-flex, .navbar-content {
+    margin-top: 0;
+    font-size: 1.1rem;
+  }
+  .top-sellers p, .blogPage-title, .aboutusPage-title {
+    font-size: 2rem;
+    margin-top: 1.5rem;
+  }
+  .top-selling-watches, .product-container, .all-product-container {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+  .product {
+    width: 90vw;
+    min-width: unset;
+    margin: 0.5rem 0;
+  }
+  .product-detail-card, .product-details, .product-image {
+    flex-direction: column;
+    width: 100%;
+    min-width: unset;
+    margin: 0;
+    padding: 1rem;
+  }
+  .footer-content, .container {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+  }
+  .blogPage-content-section, .aboutus-content-section {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .blogPage-image-container, .aboutus-content {
+    width: 100%;
+    height: auto;
+    min-width: unset;
+  }
+  .modal {
+    width: 95vw !important;
+    min-width: unset !important;
+    padding: 1rem !important;
+  }
+}
+
+/* --- Responsive Design: Mobile Phones --- */
+@media (max-width: 480px) {
+  body {
+    font-size: 1rem;
+    padding: 0;
+  }
+  #navBar {
+    font-size: 1rem;
+    padding: 0.25rem 0;
+  }
+  .logo-second {
+    font-size: 1.2rem;
+  }
+  .product, .product-detail-card, .product-details, .product-image {
+    width: 100vw;
+    min-width: unset;
+    padding: 0.5rem;
+    margin: 0;
+  }
+  .product-name, .product-price, .product-old-price, .product-new-price {
+    font-size: 1.1rem;
+  }
+  .quantity-selector, .quantity-container {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+  .footer-content, .container {
+    font-size: 0.95rem;
+    padding: 0.5rem;
+  }
+  .modal {
+    width: 100vw !important;
+    min-width: unset !important;
+    padding: 0.5rem !important;
+  }
+  button, .add-to-bag, .product-button, .auth-button {
+    font-size: 1rem;
+    min-height: 2.5rem;
+    min-width: 100%;
+    padding: 0.5rem 0;
+  }
+  img, .product-image, .blogPage-image, .aboutus-hero-image {
+    max-width: 100vw;
+    height: auto;
+  }
+  .navbar-content, .footer-content {
+    text-align: left;
+  }
+}
+
+/* --- General Responsive Utilities --- */
+img, .product-image, .blogPage-image, .aboutus-hero-image {
+  max-width: 100%;
+  height: auto;
+}
+
+.product-detail-card, .product-details, .product-image {
+  box-sizing: border-box;
+}
+
+.page-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content-wrapper {
+  flex: 1 0 auto;
+  min-height: 0;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 0 40px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  box-sizing: border-box;
+}
+
+.main-content-wrapper > main {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.all-product-container {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.product-panel {
+  text-align: center;
+  font-size: 19px;
+  padding-top: 16px !important;
+  padding-bottom: 16px !important;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  margin-bottom: 24px;
+  border-radius: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.product-container {
+  width: 100% !important;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+}
+
+footer {
+  width: 100%;
+  background: #2D232e;
+  padding-top: 32px !important;
+  padding-bottom: 32px !important;
+  flex-shrink: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  padding-top: 30px;
+}
+
+.footer-content {
+  flex: 1 1 0;
+  min-width: 200px;
+  margin: 0 16px;
+}
+
+h1, h2, h3, h4, h5, h6, p, span, div, td, th, label, .product-name, .aboutusPage-title, .research-title, .aboutus-content-heading, .aboutus-hero-content-first, .aboutus-hero-content-second, .research-hero-content-first, .research-hero-content-second {
+    user-select: none;
+    cursor: default;
+}
+
+input, textarea, button, a, select, .form-input, .product-button, .auth-button, .search-input, .filter-select {
+    user-select: text;
+    cursor: auto;
+}
+
+/* Force-disable text selection and caret everywhere except form fields and interactive elements */
+*:not(input):not(textarea):not([contenteditable="true"]):not([contenteditable=""]){
+    user-select: none !important;
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+    caret-color: transparent !important;
+    cursor: default !important;
+}
+
+input, textarea, [contenteditable="true"], [contenteditable=""] {
+    user-select: text !important;
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+    caret-color: auto !important;
+    cursor: auto !important;
+}
